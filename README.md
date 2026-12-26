@@ -23,7 +23,7 @@
   Delivery distance: 14km 
   Delivery fee: 10₾
 
-მხოლოდ ერთ error-ს წავაწყდი, ეს იყო SyntaxError: Invalid or unexpected token და ადვილად მივაგენი სტრიქონის ნომრით
+მხოლოდ ერთ error-ს წავაწყდი, ეს იყო SyntaxError: Invalid or unexpected token და ადვილად მივაგენი სტრიქონის ნომრით, 32-ე ხაზში დამხურავი ბრჭყალი მქონდა გამორჩენილი, დავხურე ბრჭყალი, შევინახე ფაილი და კოდიც უპრობლემოდ გაეშვა.
 ესა არის რაც ტერმინალმა დაბეჭდა:
 C:\Users\Greench\Desktop\10x-js\hw05-delivery\delivery.js:32
 let memberStatus = isMember ? "You are a member." : "You aren't a member, get membership.;
